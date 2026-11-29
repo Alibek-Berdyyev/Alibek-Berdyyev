@@ -1,4 +1,4 @@
-## Hi there 👋
+Hi, I'm Alibek. I'm preparing to study biomedical engineering, with a focus on early cancer diagnosis. Projects: breast tumor classification with machine learning. Languages: Turkmen, Russian, English## Hi there 👋
 
 <!--
 **Alibek-Berdyyev/Alibek-Berdyyev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
